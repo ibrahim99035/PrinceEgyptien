@@ -1,4 +1,5 @@
 import React from 'react';
+import type { Metadata } from 'next';
 import Container from '@/components/ui/Container';
 import Badge from '@/components/ui/Badge';
 import Section from '@/components/ui/Section';
@@ -6,10 +7,15 @@ import TextReveal from '@/components/interactive/TextReveal';
 import Button from '@/components/ui/Button';
 import { getActivePricedServices, getPricedServiceCategories } from '@/lib/queries/priced-services';
 import { CheckCircle, ChevronRight, TrendingUp } from 'lucide-react';
+import ServiceSchema from '@/components/seo/ServiceSchema';
 
-export const metadata = {
+export const metadata: Metadata = {
   title: 'Nos Prestations & Tarifs | Prince Egyptien',
   description: 'Découvrez nos prestations de construction avec prix indicatifs. Devis gratuit et personnalisé.',
+  openGraph: {
+    title: 'Prestations & Tarifs | Prince Egyptien',
+    description: 'Découvrez nos prestations de construction avec prix indicatifs. Devis gratuit.',
+  },
 };
 
 export default async function PrestationsPage() {
@@ -26,8 +32,22 @@ export default async function PrestationsPage() {
   const formatPrice = (price: number) =>
     price.toLocaleString('fr-FR');
 
+  const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://princeegyptien.ma';
+
   return (
-    <div className="min-h-screen">
+    <>
+      {services.map((s) => (
+        <ServiceSchema
+          key={s.id}
+          name={s.title_fr}
+          description={s.description_fr || ''}
+          url={`${siteUrl}/prestations#${s.slug}`}
+          price={s.price}
+          priceUnit={s.price_unit}
+          category={s.category || undefined}
+        />
+      ))}
+      <div className="min-h-screen">
       <section className="relative pt-40 pb-28 px-6 overflow-hidden bg-slate-900">
         <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_bottom_right,rgba(212,168,83,0.08),transparent_50%)]" />
         <Container className="relative z-10">
@@ -134,5 +154,6 @@ export default async function PrestationsPage() {
         </Container>
       </Section>
     </div>
+    </>
   );
 }

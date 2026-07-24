@@ -1,4 +1,5 @@
 import React from 'react';
+import type { Metadata } from 'next';
 import Image from 'next/image';
 import Container from '@/components/ui/Container';
 import Badge from '@/components/ui/Badge';
@@ -15,14 +16,30 @@ import { getProjectBySlug, getRelatedProjects } from '@/lib/queries/projects';
 import { getStorageUrl, getProjectImageUrl } from '@/lib/storage';
 import { MapPin, Calendar, Share2, ArrowUpRight, ChevronRight } from 'lucide-react';
 import { notFound } from 'next/navigation';
+import ProjectSchema from '@/components/seo/ProjectSchema';
 
-export const generateMetadata = async ({ params }: { params: Promise<{ slug: string }> }) => {
+export const generateMetadata = async ({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> => {
   const { slug } = await params;
   const project = await getProjectBySlug(slug);
   if (!project) return { title: 'Projet non trouvé' };
+
+  const coverMedia = project.media?.find((m) => m.is_cover) || project.media?.[0];
+  const ogImage = coverMedia ? getStorageUrl(coverMedia.storage_path) : undefined;
+
   return {
-    title: project.meta_title || `${project.title} | Prince Egyptien`,
+    title: project.meta_title || `${project.title}`,
     description: project.meta_description || project.scope_summary || '',
+    openGraph: {
+      title: project.meta_title || `${project.title}`,
+      description: project.meta_description || project.scope_summary || '',
+      images: ogImage ? [{ url: ogImage, width: 1200, height: 630 }] : undefined,
+    },
+    twitter: {
+      card: 'summary_large_image',
+      title: project.meta_title || `${project.title}`,
+      description: project.meta_description || project.scope_summary || '',
+      images: ogImage ? [ogImage] : undefined,
+    },
   };
 };
 
@@ -65,7 +82,9 @@ export default async function ProjectDetailPage({ params }: { params: Promise<{ 
   const beforeAfter = project.media?.filter((m) => m.media_type === 'before_after_pair');
 
   return (
-    <div className="bg-slate-50 text-slate-900 min-h-screen selection:bg-orange-500/30">
+    <>
+      <ProjectSchema project={project} />
+      <div className="bg-slate-50 text-slate-900 min-h-screen selection:bg-orange-500/30">
       {/* Hero */}
       <section className="relative h-[90vh] min-h-[700px] w-full flex flex-col justify-end overflow-hidden">
         <div className="absolute inset-0 z-0">
@@ -368,5 +387,6 @@ export default async function ProjectDetailPage({ params }: { params: Promise<{ 
         </section>
       </Container>
     </div>
+    </>
   );
 }

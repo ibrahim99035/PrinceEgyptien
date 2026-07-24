@@ -1,4 +1,5 @@
 import React from 'react';
+import type { Metadata } from 'next';
 import Link from 'next/link';
 import Image from 'next/image';
 import { ChevronRight, HardHat, Building2, Wrench, ShieldCheck, Leaf, Clock, Settings, Users, Trophy, CheckCircle, TrendingUp } from 'lucide-react';
@@ -6,6 +7,17 @@ import ProjectGrid from '@/components/projects/ProjectGrid';
 import { getPublishedProjects } from '@/lib/queries/projects';
 import { getActivePricedServices } from '@/lib/queries/priced-services';
 import { siteContent } from '@/lib/queries/site';
+
+export const metadata: Metadata = {
+  title: "Construction d'Exception au Maroc | Prince Egyptien",
+  description:
+    "Leader en construction résidentielle, commerciale et industrielle au Maroc. Plus de 350 projets réalisés à Casablanca, Rabat, Marrakech. Devis gratuit.",
+  openGraph: {
+    title: "Prince Egyptien | Construction d'Exception au Maroc",
+    description:
+      "Leader en construction résidentielle, commerciale et industrielle au Maroc. Plus de 350 projets réalisés.",
+  },
+};
 
 export default async function Home() {
   const featuredProjects = await getPublishedProjects({ featured: true, limit: 3 });

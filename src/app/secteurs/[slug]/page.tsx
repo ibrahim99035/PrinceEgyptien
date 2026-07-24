@@ -1,19 +1,30 @@
 import React from 'react';
+import type { Metadata } from 'next';
+import { notFound } from 'next/navigation';
 import Container from '@/components/ui/Container';
 import Badge from '@/components/ui/Badge';
 import ProjectGrid from '@/components/projects/ProjectGrid';
+import { siteContent } from '@/lib/queries/site';
 
-export const generateMetadata = async ({ params }: { params: Promise<{ slug: string }> }) => {
+export const generateMetadata = async ({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> => {
   const { slug } = await params;
+  const sector = siteContent.sectors.find((s) => s.slug === slug);
+  if (!sector) return { title: 'Secteur non trouvé' };
+
   return {
-    title: `${slug.replace(/-/g, ' ')} | Secteurs | Prince Egyptien`,
-    description: `Projets de ${slug.replace(/-/g, ' ')} réalisés par Prince Egyptien.`,
+    title: `${sector.title} | Secteurs`,
+    description: sector.description,
+    openGraph: {
+      title: sector.title,
+      description: sector.description,
+    },
   };
 };
 
 export default async function SectorDetailPage({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
-  const sectorName = slug.replace(/-/g, ' ').replace(/\b\w/g, (c) => c.toUpperCase());
+  const sector = siteContent.sectors.find((s) => s.slug === slug);
+  if (!sector) notFound();
 
   return (
     <div className="min-h-screen">
@@ -21,10 +32,10 @@ export default async function SectorDetailPage({ params }: { params: Promise<{ s
         <Container className="relative z-10">
           <Badge variant="accent" className="mb-6">Secteur</Badge>
           <h1 className="text-5xl md:text-7xl font-heading font-extrabold text-white mb-6 max-w-3xl">
-            {sectorName}
+            {sector.title}
           </h1>
           <p className="text-xl text-slate-300 max-w-2xl leading-relaxed">
-            Découvrez nos projets dans le secteur {sectorName.toLowerCase()}.
+            {sector.description}
           </p>
         </Container>
       </section>

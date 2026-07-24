@@ -1,21 +1,32 @@
 import React from 'react';
+import type { Metadata } from 'next';
+import { notFound } from 'next/navigation';
 import Container from '@/components/ui/Container';
 import Badge from '@/components/ui/Badge';
 import Button from '@/components/ui/Button';
 import RelatedProjectsCarousel from '@/components/projects/RelatedProjectsCarousel';
 import { ChevronRight, CheckCircle2 } from 'lucide-react';
+import { siteContent } from '@/lib/queries/site';
 
-export const generateMetadata = async ({ params }: { params: Promise<{ slug: string }> }) => {
+export const generateMetadata = async ({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> => {
   const { slug } = await params;
+  const service = siteContent.services.find((s) => s.slug === slug);
+  if (!service) return { title: 'Service non trouvé' };
+
   return {
-    title: `${slug.replace(/-/g, ' ')} | Services | Prince Egyptien`,
-    description: `Service de ${slug.replace(/-/g, ' ')} par Prince Egyptien.`,
+    title: service.title,
+    description: service.description,
+    openGraph: {
+      title: service.title,
+      description: service.description,
+    },
   };
 };
 
 export default async function ServiceDetailPage({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
-  const serviceName = slug.replace(/-/g, ' ').replace(/\b\w/g, (c) => c.toUpperCase());
+  const service = siteContent.services.find((s) => s.slug === slug);
+  if (!service) notFound();
 
   return (
     <div className="min-h-screen">
@@ -23,10 +34,10 @@ export default async function ServiceDetailPage({ params }: { params: Promise<{ 
         <Container className="relative z-10">
           <Badge variant="accent" className="mb-6">Service</Badge>
           <h1 className="text-5xl md:text-7xl font-heading font-extrabold text-white mb-6 max-w-3xl">
-            {serviceName}
+            {service.title}
           </h1>
           <p className="text-xl text-slate-300 max-w-2xl leading-relaxed">
-            Des solutions sur mesure pour vos projets de {serviceName.toLowerCase()}.
+            {service.description}
           </p>
         </Container>
       </section>
@@ -35,7 +46,7 @@ export default async function ServiceDetailPage({ params }: { params: Promise<{ 
         <Container>
           <div className="grid md:grid-cols-2 gap-16 items-start">
             <div className="space-y-6 text-lg text-slate-600 leading-relaxed">
-              <p>Prince Egyptien vous accompagne dans tous vos projets de {serviceName.toLowerCase()} avec une équipe d&apos;experts dédiée.</p>
+              <p>Prince Egyptien vous accompagne dans tous vos projets de {service.title.toLowerCase()} avec une équipe d&apos;experts dédiée.</p>
               <p>Notre approche combine innovation technique, respect des délais et engagement qualité pour livrer des résultats exceptionnels.</p>
               <div className="space-y-3 pt-6">
                 {['Étude de faisabilité', 'Conception détaillée', 'Exécution et suivi', 'Livraison clé en main'].map((step) => (

@@ -1,6 +1,37 @@
 const supabaseUrl = process.env.NEXT_PUBLIC_SUPABASE_URL || '';
 const serviceRoleKey = process.env.SUPABASE_SERVICE_ROLE_KEY || '';
 
+interface ServiceRoleClient {
+  from: (table: string) => {
+    select: (columns: string) => {
+      eq: (col: string, val: string) => Promise<{ data: Record<string, unknown>[] | null }>;
+    };
+  };
+}
+
+export function createServiceRoleClient(): ServiceRoleClient | null {
+  if (!supabaseUrl || !serviceRoleKey) return null;
+
+  return {
+    from: (table: string) => ({
+      select: (_columns: string) => ({
+        eq: async (col: string, val: string) => {
+          try {
+            const res = await fetch(
+              `${supabaseUrl}/rest/v1/${table}?${col}=eq.${encodeURIComponent(val)}&select=${encodeURIComponent(_columns)}`,
+              { headers: { apikey: serviceRoleKey, Authorization: `Bearer ${serviceRoleKey}` }, cache: 'no-store' }
+            );
+            const data = res.ok ? await res.json() : null;
+            return { data };
+          } catch {
+            return { data: null };
+          }
+        },
+      }),
+    }),
+  };
+}
+
 const headers = {
   apikey: serviceRoleKey,
   Authorization: `Bearer ${serviceRoleKey}`,
