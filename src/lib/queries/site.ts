@@ -50,7 +50,7 @@ export const siteContent = {
     { id: 2, slug: 'livraison-complexe-sportif', title: 'Livraison du nouveau Complexe Sportif Olympique de Marrakech', excerpt: "Un projet d'envergure nationale livré dans les délais...", category: 'Projet', date: '2025-05-20' },
     { id: 3, slug: 'normes-parasismiques-2025', title: 'Nouvelles normes parasismiques : ce qui change', excerpt: 'Le Maroc renforce ses exigences sismiques...', category: 'Réglementation', date: '2025-04-10' },
     { id: 4, slug: 'materiaux-eco-responsables', title: 'Guide des matériaux éco-responsables', excerpt: 'Béton bas carbone, bois lamellé-croisé...', category: 'Guide', date: '2025-03-05' },
-    { id: 5, slug: 'prix-excellence-construction', title: "Prince Egyptien remporte le Prix d'Excellence 2025", excerpt: 'Notre projet Villa Lumière a été récompensé...', category: 'Distinction', date: '2025-02-18' },
+    { id: 5, slug: 'prix-excellence-construction', title: "Le Prince Egyptien remporte le Prix d'Excellence 2025", excerpt: 'Notre projet Villa Lumière a été récompensé...', category: 'Distinction', date: '2025-02-18' },
   ],
   jobs: [
     { title: 'Chef de Projet Construction', location: 'Casablanca', type: 'CDI', experience: '5-10 ans' },
@@ -60,9 +60,7 @@ export const siteContent = {
     { title: 'Technicien Supérieur Génie Civil', location: 'Tanger', type: 'CDI', experience: '2-4 ans' },
   ],
   offices: [
-    { city: 'Casablanca (Siège)', address: "123 Boulevard de l'Architecture, 20000", phone: '+33 1 23 45 67 89', email: 'contact@prince-egyptien.com', hours: 'Lun-Ven: 8h-18h' },
-    { city: 'Rabat', address: '456 Avenue Mohammed V, 10000', phone: '+33 1 23 45 67 90', email: 'rabat@prince-egyptien.com', hours: 'Lun-Ven: 8h-17h30' },
-    { city: 'Marrakech', address: '789 Rue de la Médina, 40000', phone: '+33 1 23 45 67 91', email: 'marrakech@prince-egyptien.com', hours: 'Lun-Ven: 8h30-17h30' },
+    { city: 'Brest', address: '8 rue du Béarn, 2900', phone: '0751072938', email: 'contact@prince-egyptien.com', hours: 'Lun-Ven: 8h-18h' },
   ],
   benefits: [
     { title: 'Mutuelle Santé', description: 'Couverture complète pour vous et votre famille' },

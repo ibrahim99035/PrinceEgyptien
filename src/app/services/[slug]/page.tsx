@@ -46,7 +46,7 @@ export default async function ServiceDetailPage({ params }: { params: Promise<{ 
         <Container>
           <div className="grid md:grid-cols-2 gap-16 items-start">
             <div className="space-y-6 text-lg text-slate-600 leading-relaxed">
-              <p>Prince Egyptien vous accompagne dans tous vos projets de {service.title.toLowerCase()} avec une équipe d&apos;experts dédiée.</p>
+              <p>Le Prince Egyptien vous accompagne dans tous vos projets de {service.title.toLowerCase()} avec une équipe d&apos;experts dédiée.</p>
               <p>Notre approche combine innovation technique, respect des délais et engagement qualité pour livrer des résultats exceptionnels.</p>
               <div className="space-y-3 pt-6">
                 {['Étude de faisabilité', 'Conception détaillée', 'Exécution et suivi', 'Livraison clé en main'].map((step) => (

@@ -10,10 +10,10 @@ import { CheckCircle, ChevronRight, TrendingUp } from 'lucide-react';
 import ServiceSchema from '@/components/seo/ServiceSchema';
 
 export const metadata: Metadata = {
-  title: 'Nos Prestations & Tarifs | Prince Egyptien',
+  title: 'Nos Prestations & Tarifs | Le Prince Egyptien',
   description: 'Découvrez nos prestations de construction avec prix indicatifs. Devis gratuit et personnalisé.',
   openGraph: {
-    title: 'Prestations & Tarifs | Prince Egyptien',
+    title: 'Prestations & Tarifs | Le Prince Egyptien',
     description: 'Découvrez nos prestations de construction avec prix indicatifs. Devis gratuit.',
   },
 };

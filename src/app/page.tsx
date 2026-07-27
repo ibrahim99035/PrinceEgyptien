@@ -9,11 +9,11 @@ import { getActivePricedServices } from '@/lib/queries/priced-services';
 import { siteContent } from '@/lib/queries/site';
 
 export const metadata: Metadata = {
-  title: "Construction d'Exception au Maroc | Prince Egyptien",
+  title: "Construction d'Exception au Maroc | Le Prince Egyptien",
   description:
     "Leader en construction résidentielle, commerciale et industrielle au Maroc. Plus de 350 projets réalisés à Casablanca, Rabat, Marrakech. Devis gratuit.",
   openGraph: {
-    title: "Prince Egyptien | Construction d'Exception au Maroc",
+    title: "Le Prince Egyptien | Construction d'Exception au Maroc",
     description:
       "Leader en construction résidentielle, commerciale et industrielle au Maroc. Plus de 350 projets réalisés.",
   },
@@ -79,7 +79,7 @@ export default async function Home() {
       <section className="py-24 bg-slate-50">
         <div className="max-w-7xl mx-auto px-6 md:px-12 lg:px-24 grid md:grid-cols-2 gap-16 items-center">
           <div className="relative aspect-square md:aspect-[4/3] rounded-2xl overflow-hidden shadow-2xl">
-            <Image src="/images/modern_villa.png" alt="About Prince Egyptien" fill className="object-cover" />
+            <Image src="/images/modern_villa.png" alt="About Le Prince Egyptien" fill className="object-cover" />
           </div>
           <div>
             <h2 className="text-slate-500 font-bold tracking-wider uppercase text-sm mb-2">À Propos De Nous</h2>
@@ -87,7 +87,7 @@ export default async function Home() {
               L&apos;ingénierie au service de votre vision
             </h3>
             <p className="text-slate-600 text-lg leading-relaxed mb-8">
-              Prince Egyptien est un leader reconnu dans le secteur de la construction.
+              Le Prince Egyptien est un leader reconnu dans le secteur de la construction.
               Nous combinons expertise technique, matériaux de pointe et un engagement indéfectible
               envers la qualité pour livrer des projets qui façonnent le paysage de demain.
             </p>

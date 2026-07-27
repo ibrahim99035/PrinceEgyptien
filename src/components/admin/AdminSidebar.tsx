@@ -73,7 +73,7 @@ export default function AdminSidebar() {
           {!collapsed && (
             <div>
               <span className="font-heading font-extrabold text-white text-lg">Admin</span>
-              <p className="text-xs text-slate-500">Prince Egyptien</p>
+              <p className="text-xs text-slate-500">Le Prince Egyptien</p>
             </div>
           )}
         </Link>

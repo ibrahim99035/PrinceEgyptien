@@ -455,14 +455,14 @@ export default function ProjectForm({ projectId, initialData }: ProjectFormProps
               <label className="block text-sm font-bold text-slate-700 mb-2">Meta title</label>
               <input type="text" name="meta_title" value={formData.meta_title} onChange={handleChange}
                 className="w-full px-4 py-3 bg-slate-50 border border-slate-200 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-orange-500/20 focus:border-orange-500 transition-all"
-                placeholder="Prince Egyptien - Projet: Villa Lumière" />
+                placeholder="Le Prince Egyptien - Projet: Villa Lumière" />
               <p className="text-xs text-slate-400 mt-1">{formData.meta_title.length} caractères</p>
             </div>
             <div>
               <label className="block text-sm font-bold text-slate-700 mb-2">Meta description</label>
               <textarea name="meta_description" value={formData.meta_description} onChange={handleChange} rows={3}
                 className="w-full px-4 py-3 bg-slate-50 border border-slate-200 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-orange-500/20 focus:border-orange-500 transition-all resize-none"
-                placeholder="Découvrez la réalisation du projet Villa Lumière par Prince Egyptien..." />
+                placeholder="Découvrez la réalisation du projet Villa Lumière par Le Prince Egyptien..." />
               <p className="text-xs text-slate-400 mt-1">{formData.meta_description.length} caractères</p>
             </div>
             <div className="bg-slate-50 rounded-xl border border-slate-200 p-6">

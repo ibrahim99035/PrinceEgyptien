@@ -6,6 +6,7 @@ import Footer from '@/components/layout/Footer';
 import SmoothScroll from '@/components/interactive/SmoothScroll';
 import ScrollProgressBar from '@/components/interactive/ScrollProgressBar';
 import PageTransition from '@/components/interactive/PageTransition';
+import ScrollToTop from '@/components/interactive/ScrollToTop';
 
 export default function AppShell({ children }: { children: React.ReactNode }) {
   const pathname = usePathname();
@@ -28,6 +29,7 @@ export default function AppShell({ children }: { children: React.ReactNode }) {
         <PageTransition>{children}</PageTransition>
       </main>
       <Footer />
+      <ScrollToTop />
       <div className="noise-overlay" />
     </SmoothScroll>
   );

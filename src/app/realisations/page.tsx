@@ -7,9 +7,9 @@ import { HardHat, ArrowDown } from 'lucide-react';
 import { getPublishedProjects } from '@/lib/queries/projects';
 
 export const metadata = {
-  title: 'Nos Réalisations | Prince Egyptien',
+  title: 'Nos Réalisations | Le Prince Egyptien',
   description:
-    'Découvrez les projets exceptionnels de construction réalisés par Prince Egyptien : résidentiel, commercial, infrastructure et santé.',
+    'Découvrez les projets exceptionnels de construction réalisés par Le Prince Egyptien : résidentiel, commercial, infrastructure et santé.',
 };
 
 export default async function RealisationsPage() {

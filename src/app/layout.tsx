@@ -23,8 +23,8 @@ export const viewport = {
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: "Prince Egyptien | Construction d'Exception",
-    template: "%s | Prince Egyptien",
+    default: "Le Prince Egyptien | Construction d'Exception",
+    template: "%s | Le Prince Egyptien",
   },
   description:
     "Votre partenaire de confiance pour vos projets de construction résidentiels, commerciaux et industriels au Maroc.",
@@ -32,14 +32,14 @@ export const metadata: Metadata = {
   openGraph: {
     type: 'website',
     locale: 'fr_FR',
-    siteName: 'Prince Egyptien',
-    title: "Prince Egyptien | Construction d'Exception",
+    siteName: 'Le Prince Egyptien',
+    title: "Le Prince Egyptien | Construction d'Exception",
     description: 'Expert en construction et génie civil au Maroc depuis 2005.',
     images: [{ url: '/og-image.jpg', width: 1200, height: 630 }],
   },
   twitter: {
     card: 'summary_large_image',
-    title: "Prince Egyptien | Construction d'Exception",
+    title: "Le Prince Egyptien | Construction d'Exception",
     description: 'Expert en construction et génie civil au Maroc depuis 2005.',
     images: ['/og-image.jpg'],
   },

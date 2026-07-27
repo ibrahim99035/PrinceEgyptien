@@ -24,8 +24,8 @@ const valueIconMap: Record<string, React.ComponentType<{ className?: string }>> 
 };
 
 export const metadata = {
-  title: 'À Propos | Prince Egyptien',
-  description: "Découvrez l'histoire, les valeurs et l'équipe de Prince Egyptien, leader dans la construction au Maroc.",
+  title: 'À Propos | Le Prince Egyptien',
+  description: "Découvrez l'histoire, les valeurs et l'équipe de Le Prince Egyptien, leader dans la construction au Maroc.",
 };
 
 export default function AboutPage() {
@@ -42,7 +42,7 @@ export default function AboutPage() {
             L&apos;ingénierie au service de votre vision
           </TextReveal>
           <p className="text-xl text-slate-300 max-w-2xl leading-relaxed">
-            Depuis plus de 20 ans, Prince Egyptien façonne le paysage marocain avec
+            Depuis plus de 20 ans, Le Prince Egyptien façonne le paysage marocain avec
             des projets d&apos;exception qui allient innovation technique et excellence architecturale.
           </p>
         </Container>
@@ -71,7 +71,7 @@ export default function AboutPage() {
         <Container>
           <div className="grid md:grid-cols-2 gap-16 items-center">
             <div className="relative aspect-[4/3] rounded-2xl overflow-hidden shadow-2xl">
-              <Image src="/images/modern_villa.png" alt="Prince Egyptien" fill className="object-cover" />
+              <Image src="/images/modern_villa.png" alt="Le Prince Egyptien" fill className="object-cover" />
             </div>
             <div>
               <Badge variant="outline" className="mb-4">Notre Histoire</Badge>
@@ -79,7 +79,7 @@ export default function AboutPage() {
                 Une expertise née de la passion
               </h2>
               <div className="space-y-4 text-slate-600 leading-relaxed">
-                <p>Fondé en 2004, Prince Egyptien est né d&apos;une vision claire : devenir le partenaire de référence dans le secteur de la construction au Maroc et en Afrique.</p>
+                <p>Fondé en 2004, Le Prince Egyptien est né d&apos;une vision claire : devenir le partenaire de référence dans le secteur de la construction au Maroc et en Afrique.</p>
                 <p>Ce qui a commencé comme une petite entreprise de rénovation s&apos;est transformé en un groupe multi-spécialiste employant plus de 120 collaborateurs, avec un portfolio de plus de 350 projets livrés.</p>
                 <p>Aujourd&apos;hui, nous sommes reconnus pour notre expertise dans les projets complexes, notre capacité à innover et notre engagement indéfectible envers la qualité.</p>
               </div>

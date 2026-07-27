@@ -37,11 +37,11 @@ export default async function ArticleDetailPage({ params }: { params: Promise<{ 
     datePublished: article.date,
     author: {
       '@type': 'Organization',
-      name: 'Prince Egyptien',
+      name: 'Le Prince Egyptien',
     },
     publisher: {
       '@type': 'Organization',
-      name: 'Prince Egyptien',
+      name: 'Le Prince Egyptien',
     },
   };
 
@@ -71,7 +71,7 @@ export default async function ArticleDetailPage({ params }: { params: Promise<{ 
             </div>
             <div className="flex items-center gap-2">
               <User className="w-4 h-4 text-orange-500" />
-              Prince Egyptien
+              Le Prince Egyptien
             </div>
             <button className="flex items-center gap-2 ml-auto text-orange-500 hover:text-orange-600 font-bold transition-colors">
               <Share2 className="w-4 h-4" /> Partager

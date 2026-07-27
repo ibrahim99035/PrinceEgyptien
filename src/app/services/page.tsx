@@ -26,7 +26,7 @@ const featuresMap: Record<string, string[]> = {
 };
 
 export const metadata = {
-  title: 'Nos Services | Prince Egyptien',
+  title: 'Nos Services | Le Prince Egyptien',
   description: "Découvrez l'ensemble de nos services de construction, rénovation et génie civil au Maroc.",
 };
 

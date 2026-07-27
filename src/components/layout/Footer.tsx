@@ -47,7 +47,7 @@ export default function Footer() {
                 PE
               </div>
               <span className="font-heading font-extrabold text-xl text-white">
-                Prince Egyptien
+                Le Prince Egyptien
               </span>
             </Link>
             <p className="text-sm text-slate-400 leading-relaxed mb-8 max-w-sm">
@@ -57,11 +57,11 @@ export default function Footer() {
             <div className="space-y-3 text-sm mb-8">
               <div className="flex items-center gap-3 text-slate-400">
                 <MapPin className="w-4 h-4 text-orange-500 shrink-0" />
-                <span>123 Boulevard de l&apos;Architecture, 75008 Paris</span>
+                <span>8 rue du Béarn, 2900 Brest</span>
               </div>
-              <a href="tel:+33123456789" className="flex items-center gap-3 hover:text-orange-500 transition-colors">
+              <a href="tel:0751072938" className="flex items-center gap-3 hover:text-orange-500 transition-colors">
                 <Phone className="w-4 h-4 text-orange-500 shrink-0" />
-                <span>+33 1 23 45 67 89</span>
+                <span>0751072938</span>
               </a>
               <a href="mailto:contact@prince-egyptien.com" className="flex items-center gap-3 hover:text-orange-500 transition-colors">
                 <Mail className="w-4 h-4 text-orange-500 shrink-0" />
@@ -96,7 +96,7 @@ export default function Footer() {
 
         {/* Bottom bar */}
         <div className="pt-8 border-t border-slate-800 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-slate-500">
-          <p>© {new Date().getFullYear()} Prince Egyptien. Tous droits réservés.</p>
+          <p>© {new Date().getFullYear()} Le Prince Egyptien. Tous droits réservés.</p>
           <div className="flex items-center gap-6">
             <Link href="/politique-de-confidentialite" className="hover:text-slate-300 transition-colors">
               Confidentialité

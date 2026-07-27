@@ -23,8 +23,8 @@ const jobDescMap: Record<string, string> = {
 };
 
 export const metadata = {
-  title: 'Carrières | Prince Egyptien',
-  description: "Rejoignez l'équipe Prince Egyptien et participez à des projets d'exception dans la construction au Maroc.",
+  title: 'Carrières | Le Prince Egyptien',
+  description: "Rejoignez l'équipe Le Prince Egyptien et participez à des projets d'exception dans la construction au Maroc.",
 };
 
 export default function CareersPage() {

@@ -3,7 +3,7 @@ import { createServerSupabaseClient } from '@/lib/supabase/server';
 import AdminSidebar from '@/components/admin/AdminSidebar';
 
 export const metadata = {
-  title: 'Admin | Prince Egyptien',
+  title: 'Admin | Le Prince Egyptien',
   robots: 'noindex, nofollow',
 };
 

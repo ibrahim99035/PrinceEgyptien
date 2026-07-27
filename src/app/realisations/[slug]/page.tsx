@@ -327,7 +327,7 @@ export default async function ProjectDetailPage({ params }: { params: Promise<{ 
                     PE
                   </div>
                   <div className="text-left">
-                    <p className="text-white font-bold text-sm">Prince Egyptien</p>
+                    <p className="text-white font-bold text-sm">Le Prince Egyptien</p>
                     <p className="text-xs">Direction des Projets</p>
                   </div>
                 </div>

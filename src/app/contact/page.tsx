@@ -8,8 +8,8 @@ import { MapPin, Phone, Mail, Clock, ChevronRight } from 'lucide-react';
 import { siteContent } from '@/lib/queries/site';
 
 export const metadata = {
-  title: 'Contact | Prince Egyptien',
-  description: 'Contactez Prince Egyptien pour vos projets de construction. Demandez un devis gratuit et personnalisé.',
+  title: 'Contact | Le Prince Egyptien',
+  description: 'Contactez Le Prince Egyptien pour vos projets de construction. Demandez un devis gratuit et personnalisé.',
 };
 
 export default function ContactPage() {
@@ -36,7 +36,7 @@ export default function ContactPage() {
             </div>
 
             <div className="lg:col-span-2 space-y-8">
-              <h2 className="text-3xl font-heading font-extrabold text-slate-900 mb-8">Nos Agences</h2>
+              <h2 className="text-3xl font-heading font-extrabold text-slate-900 mb-8">Notre Agence</h2>
 
               {siteContent.offices.map((office) => (
                 <div
@@ -70,8 +70,8 @@ export default function ContactPage() {
                 <p className="text-sm text-white/90 mb-4">
                   Notre équipe d&apos;intervention est disponible 7j/7 pour vos besoins urgents.
                 </p>
-                <a href="tel:+33123456789" className="inline-flex items-center gap-2 font-bold text-white hover:underline">
-                  +33 1 23 45 67 89 <ChevronRight className="w-4 h-4" />
+                <a href="tel:0751072938" className="inline-flex items-center gap-2 font-bold text-white hover:underline">
+                  0751072938 <ChevronRight className="w-4 h-4" />
                 </a>
               </div>
             </div>

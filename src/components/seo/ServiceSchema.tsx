@@ -16,7 +16,7 @@ export default function ServiceSchema({ name, description, url, price, priceUnit
     url,
     provider: {
       '@type': 'Organization',
-      name: 'Prince Egyptien',
+      name: 'Le Prince Egyptien',
     },
     areaServed: { '@type': 'Country', name: 'Maroc' },
     availableChannel: {

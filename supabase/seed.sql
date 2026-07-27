@@ -1,5 +1,5 @@
 -- =============================================================
--- SEED: Prince Egyptien — Complete Project Data
+-- SEED: Le Prince Egyptien — Complete Project Data
 -- Paste this into your Supabase Dashboard SQL Editor and run
 -- =============================================================
 
@@ -28,8 +28,8 @@ INSERT INTO public.projects (id, slug, title, subtitle, category_id, status, is_
    'Nous avons conçu un système de pieux forés de 800 mm de diamètre atteignant le substratum rocheux. La piscine a été préfabriquée en acier Corten et positionnée par grue mobile de 200 tonnes. Des amortisseurs sismiques à fluide visqueux ont été installés aux points stratégiques de la structure. Un plan logistique avec livraisons nocturnes et stockage externalisé a été mis en place.',
    ARRAY['Béton Armé Haute Performance', 'Verre Feuilleté', 'Bois Exotique Iroko', 'Pierre Naturelle', 'Acier Corten', 'Marbre Italien'],
    ARRAY['Grue Mobile 200T', 'Pompe à Béton', 'Nacelle', 'Plateforme Vibrante', 'Scanner 3D'],
-   'Un chef-d''œuvre architectural qui a valu à Prince Egyptien le Prix d''Excellence de la Construction 2025. Le client a exprimé une satisfaction totale, saluant la qualité des finitions et le respect exemplaire des délais.',
-   1240, 1, 'Villa Lumière - Construction Villa Luxe Casablanca', 'Découvrez la Villa Lumière, une résidence de luxe de 1200 m² construite par Prince Egyptien à Casablanca.', '2025-07-20'),
+   'Un chef-d''œuvre architectural qui a valu à Le Prince Egyptien le Prix d''Excellence de la Construction 2025. Le client a exprimé une satisfaction totale, saluant la qualité des finitions et le respect exemplaire des délais.',
+   1240, 1, 'Villa Lumière - Construction Villa Luxe Casablanca', 'Découvrez la Villa Lumière, une résidence de luxe de 1200 m² construite par Le Prince Egyptien à Casablanca.', '2025-07-20'),
 
   ('a0000000-0000-0000-0000-000000000002', 'tour-eco-avenir', 'Tour Éco-Avenir', 'L''excellence durable au cœur de la capitale', (SELECT id FROM project_categories WHERE slug = 'commercial'), 'published', true, 'Rabat', 'Maroc', 34.0209, -6.8416, 'Groupe Eco-Immo', false, 2025, 24, '45M - 60M DH', false, 8500, 'Tour commerciale futuriste intégrant des jardins verticaux et une architecture à énergie positive.',
    'La Tour Éco-Avenir est un immeuble de bureaux de 25 étages qui redéfinit les standards de la construction durable au Maroc. Premier bâtiment à énergie positive du pays, elle produit plus d''énergie qu''elle n''en consomme grâce à ses 3 000 m² de panneaux photovoltaïques et son système géothermique innovant. Les façades sont habillées de jardins verticaux qui améliorent la qualité de l''air et l''isolation thermique. Le hall d''entrée de 15 mètres de hauteur est un espace monumental baigné de lumière naturelle.',
@@ -38,7 +38,7 @@ INSERT INTO public.projects (id, slug, title, subtitle, category_id, status, is_
    ARRAY['Béton Bas Carbone', 'Verre Photovoltaïque', 'Acier Recyclé', 'Bois Lamellé-Croisé', 'Végétation Méditerranéenne'],
    ARRAY['Grue à Tour', 'Bétonnière Automatisée', 'Système d''Irrigation Intelligent', ' drones de chantier'],
    'Premier bâtiment à énergie positive du Maroc. Certification BREEAM Outstanding. Réduction de 65% de l''empreinte carbone par rapport à un immeuble conventionnel.',
-   890, 2, 'Tour Éco-Avenir - Immeuble Bureaux Durable Rabat', 'La Tour Éco-Avenir : 25 étages, énergie positive, jardins verticaux. Une réalisation Prince Egyptien à Rabat.', '2025-07-15'),
+   890, 2, 'Tour Éco-Avenir - Immeuble Bureaux Durable Rabat', 'La Tour Éco-Avenir : 25 étages, énergie positive, jardins verticaux. Une réalisation Le Prince Egyptien à Rabat.', '2025-07-15'),
 
   ('a0000000-0000-0000-0000-000000000003', 'residence-azur', 'Résidence Azur', 'Le luxe paisible au cœur de l''oasis', (SELECT id FROM project_categories WHERE slug = 'residentiel'), 'published', true, 'Marrakech', 'Maroc', 31.6295, -7.9811, 'Promo-Palm SARL', false, 2023, 22, '25M - 35M DH', true, 4500, 'Complexe résidentiel haut de gamme avec 12 villas et espaces communs paysagers.',
    'La Résidence Azur est un ensemble résidentiel exclusif de 12 villas situé dans le prestigieux quartier de l''Ourika à Marrakech. Chaque villa de 350 m² dispose de 5 suites, d''une piscine privée et d''un jardin andalou. Le complexe offre des espaces communs somptueux : spa, salle de sport, piscine olympique et un jardin botanique de 2 000 m².',
@@ -47,19 +47,19 @@ INSERT INTO public.projects (id, slug, title, subtitle, category_id, status, is_
    ARRAY['Béton Imprimé', 'Pierre de Marrakech', 'Terre Cuite', 'Bois de Cèdre', 'Zellige'],
    ARRAY['Mini-Pelle', 'Compacteur', 'Niveleuse', 'Camion Toupie'],
    '100% des villas vendues avant livraison. Prix moyen de 5,8M DH par villa. Satisfaction client mesurée à 9,2/10.',
-   567, 3, 'Résidence Azur - Villas Luxe Marrakech', 'Résidence Azur : 12 villas de luxe avec piscine et jardin à Marrakech par Prince Egyptien.', '2024-07-10'),
+   567, 3, 'Résidence Azur - Villas Luxe Marrakech', 'Résidence Azur : 12 villas de luxe avec piscine et jardin à Marrakech par Le Prince Egyptien.', '2024-07-10'),
 
   ('a0000000-0000-0000-0000-000000000004', 'centre-sante-med', 'Centre de Santé Med', 'L''excellence médicale dans un cadre apaisant', (SELECT id FROM project_categories WHERE slug = 'sante'), 'published', false, 'Tanger', 'Maroc', 35.7673, -5.7998, 'Ministère de la Santé', false, 2024, 20, '35M - 50M DH', false, 6800, 'Hôpital de pointe de 200 lits avec blocs opératoires intelligents et imagerie médicale de dernière génération.',
-    NULL, NULL, NULL, NULL, NULL, NULL, 234, 4, 'Centre de Santé Med - Hôpital Pointe Tanger', 'Centre hospitalier de 200 lits construit par Prince Egyptien à Tanger.', '2024-07-05'),
+    NULL, NULL, NULL, NULL, NULL, NULL, 234, 4, 'Centre de Santé Med - Hôpital Pointe Tanger', 'Centre hospitalier de 200 lits construit par Le Prince Egyptien à Tanger.', '2024-07-05'),
 
   ('a0000000-0000-0000-0000-000000000005', 'pont-moulay-idriss', 'Pont Moulay Idriss', 'Une prouesse technique au service du royaume', (SELECT id FROM project_categories WHERE slug = 'infrastructure'), 'published', false, 'Fès', 'Maroc', 34.0333, -5.0000, 'Ministère de l''Équipement', false, 2023, 36, '120M - 150M DH', false, 0, 'Pont à haubans de 800 mètres reliant les deux rives de la vallée de l''Oued Fès.',
-    NULL, NULL, NULL, NULL, NULL, NULL, 1890, 5, 'Pont Moulay Idriss - Infrastructure Fès', 'Le Pont Moulay Idriss : 800m de pont à haubans à Fès par Prince Egyptien.', '2023-11-20'),
+    NULL, NULL, NULL, NULL, NULL, NULL, 1890, 5, 'Pont Moulay Idriss - Infrastructure Fès', 'Le Pont Moulay Idriss : 800m de pont à haubans à Fès par Le Prince Egyptien.', '2023-11-20'),
 
   ('a0000000-0000-0000-0000-000000000006', 'complexe-sportif-olympique', 'Complexe Sportif Olympique', 'Le temple du sport marocain', (SELECT id FROM project_categories WHERE slug = 'infrastructure'), 'published', true, 'Marrakech', 'Maroc', 31.6295, -7.9811, 'Ministère des Sports', false, 2025, 30, '200M - 280M DH', false, 45000, 'Stade multifonction de 45 000 places avec toiture rétractable et écran géant LED 360°.',
-    NULL, NULL, NULL, NULL, NULL, NULL, 3456, 6, 'Complexe Sportif Olympique Marrakech', 'Stade de 45000 places avec toit rétractable construit par Prince Egyptien à Marrakech.', '2025-06-01'),
+    NULL, NULL, NULL, NULL, NULL, NULL, 3456, 6, 'Complexe Sportif Olympique Marrakech', 'Stade de 45000 places avec toit rétractable construit par Le Prince Egyptien à Marrakech.', '2025-06-01'),
 
   ('a0000000-0000-0000-0000-000000000007', 'hotel-royal-riad', 'Hôtel Royal Riad', 'Le luxe authentique revisité', (SELECT id FROM project_categories WHERE slug = 'hotellerie'), 'published', false, 'Marrakech', 'Maroc', 31.6244, -7.9885, 'Groupe Royal Hôtels', true, 2024, 16, '60M - 80M DH', false, 3200, 'Hôtel 5 étoiles de 45 suites alliant architecture traditionnelle marocaine et modernité.',
-    NULL, NULL, NULL, NULL, NULL, NULL, 789, 7, 'Hôtel Royal Riad - Hôtel Luxe Marrakech', 'Hôtel 5 étoiles de 45 suites à Marrakech par Prince Egyptien.', '2024-12-01');
+    NULL, NULL, NULL, NULL, NULL, NULL, 789, 7, 'Hôtel Royal Riad - Hôtel Luxe Marrakech', 'Hôtel 5 étoiles de 45 suites à Marrakech par Le Prince Egyptien.', '2024-12-01');
 
 -- =============================================================
 -- PROJECT MEDIA

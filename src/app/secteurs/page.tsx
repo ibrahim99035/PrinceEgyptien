@@ -26,8 +26,8 @@ const countMap: Record<string, number> = {
 };
 
 export const metadata = {
-  title: "Secteurs d'Activité | Prince Egyptien",
-  description: "Découvrez les secteurs dans lesquels Prince Egyptien intervient : résidentiel, commercial, industriel, santé, éducation et infrastructure.",
+  title: "Secteurs d'Activité | Le Prince Egyptien",
+  description: "Découvrez les secteurs dans lesquels Le Prince Egyptien intervient : résidentiel, commercial, industriel, santé, éducation et infrastructure.",
 };
 
 export default function SectorsPage() {

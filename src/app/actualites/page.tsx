@@ -18,8 +18,8 @@ const imageMap: Record<string, string> = {
 };
 
 export const metadata = {
-  title: 'Actualités | Prince Egyptien',
-  description: "Suivez l'actualité de Prince Egyptien : projets, innovations, distinctions et guide de la construction.",
+  title: 'Actualités | Le Prince Egyptien',
+  description: "Suivez l'actualité de Le Prince Egyptien : projets, innovations, distinctions et guide de la construction.",
 };
 
 export default function NewsPage() {
