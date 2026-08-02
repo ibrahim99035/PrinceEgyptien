@@ -34,6 +34,14 @@ export default function AboutPage() {
       <section className="relative pt-40 pb-28 px-6 overflow-hidden bg-slate-900">
         <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top_left,rgba(212,168,83,0.08),transparent_50%)]" />
         <Container className="relative z-10">
+          <div className="mb-10">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              src="/images/logo.svg"
+              alt="Le Prince Egyptien — Logo"
+              className="mx-auto max-w-xs md:max-w-sm w-full drop-shadow-2xl"
+            />
+          </div>
           <Badge variant="accent" className="mb-6">Qui sommes-nous</Badge>
           <TextReveal
             as="h1"

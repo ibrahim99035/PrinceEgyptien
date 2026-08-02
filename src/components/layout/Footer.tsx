@@ -1,6 +1,7 @@
 import React from 'react';
 import Link from 'next/link';
 import SocialIcons from './SocialIcons';
+import BrandMark from '@/components/brand/BrandMark';
 import { MapPin, Phone, Mail, ChevronRight, ArrowUp } from 'lucide-react';
 
 const footerLinks = [
@@ -43,9 +44,7 @@ export default function Footer() {
           {/* Brand */}
           <div className="lg:col-span-2">
             <Link href="/" className="flex items-center gap-3 mb-6 group">
-              <div className="w-10 h-10 bg-gradient-to-br from-orange-500 to-amber-600 rounded-xl flex items-center justify-center font-bold text-white shadow-lg">
-                PE
-              </div>
+              <BrandMark className="w-10 h-10 drop-shadow-lg" />
               <span className="font-heading font-extrabold text-xl text-white">
                 Le Prince Egyptien
               </span>

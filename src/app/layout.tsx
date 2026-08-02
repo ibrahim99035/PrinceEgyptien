@@ -14,6 +14,9 @@ const outfit = Outfit({
   variable: '--font-outfit',
 });
 
+const brandFontsUrl =
+  'https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Cormorant+Garamond:wght@700&display=swap';
+
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://princeegyptien.ma';
 
 export const viewport = {
@@ -63,6 +66,11 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="fr" className="scroll-smooth">
+      <head>
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
+        <link href={brandFontsUrl} rel="stylesheet" />
+      </head>
       <body
         className={`${inter.variable} ${outfit.variable} font-sans min-h-screen bg-slate-50 text-slate-900 antialiased flex flex-col selection:bg-orange-500/30`}
       >

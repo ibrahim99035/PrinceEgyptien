@@ -4,6 +4,7 @@ import React, { useState, useEffect } from 'react';
 import Link from 'next/link';
 import { Menu, X, ChevronDown } from 'lucide-react';
 import { motion, AnimatePresence } from 'framer-motion';
+import BrandMark from '@/components/brand/BrandMark';
 
 const NAV_LINKS = [
   { href: '/', label: 'Accueil' },
@@ -53,9 +54,7 @@ export default function Header() {
     >
       <div className="max-w-7xl mx-auto px-6 md:px-12 lg:px-24 flex items-center justify-between">
         <Link href="/" className="flex items-center gap-3 z-50 group">
-          <div className="w-10 h-10 bg-gradient-to-br from-orange-500 to-amber-500 rounded-xl flex items-center justify-center font-bold text-white text-lg shadow-lg group-hover:shadow-orange-500/30 transition-shadow">
-            PE
-          </div>
+          <BrandMark className="w-10 h-10 drop-shadow-lg group-hover:drop-shadow-[0_4px_12px_rgba(245,158,11,0.4)] transition-shadow" />
           <span className={`font-heading font-extrabold text-xl tracking-tight transition-colors ${
             isScrolled ? 'text-white' : 'text-white drop-shadow-md'
           }`}>

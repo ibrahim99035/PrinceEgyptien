@@ -4,6 +4,7 @@ import { useState } from 'react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { createClient } from '@/lib/supabase/client';
+import BrandMark from '@/components/brand/BrandMark';
 import { useRouter } from 'next/navigation';
 import {
   LayoutDashboard,
@@ -67,9 +68,7 @@ export default function AdminSidebar() {
       {/* Logo */}
       <div className={`p-4 lg:p-6 border-b border-slate-800 ${collapsed ? 'text-center' : ''}`}>
         <Link href="/admin" className="flex items-center gap-3" onClick={() => setMobileOpen(false)}>
-          <div className="w-10 h-10 bg-gradient-to-br from-orange-500 to-amber-600 rounded-xl flex items-center justify-center font-bold text-white shrink-0">
-            PE
-          </div>
+          <BrandMark className="w-10 h-10 shrink-0" />
           {!collapsed && (
             <div>
               <span className="font-heading font-extrabold text-white text-lg">Admin</span>

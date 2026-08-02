@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="100%" height="100%">
+  <defs>
+    <!-- Gold Gradient -->
+    <linearGradient id="goldGrad" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F97316" />
+      <stop offset="50%" stop-color="#FB923C" />
+      <stop offset="100%" stop-color="#F59E0B" />
+    </linearGradient>
+
+    <!-- Royal Pharaoh Blue Accent Gradient -->
+    <linearGradient id="pharaohBlue" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E3A8A" />
+      <stop offset="100%" stop-color="#0F172A" />
+    </linearGradient>
+  </defs>
+
+  <!-- Background Layer -->
+  <rect width="100%" height="100%" fill="#0F172A" />
+
+  <!-- Grid Blueprint Accent (Subtle Architectural Lines) -->
+  <g stroke="#1E293B" stroke-width="1" opacity="0.3">
+    <line x1="100" y1="0" x2="100" y2="600" />
+    <line x1="400" y1="0" x2="400" y2="600" />
+    <line x1="700" y1="0" x2="700" y2="600" />
+    <line x1="0" y1="150" x2="800" y2="150" />
+    <line x1="0" y1="450" x2="800" y2="450" />
+  </g>
+
+  <!-- LOGO MARK: THE PRINCE "A" MONOGRAM -->
+  <g transform="translate(400, 210)">
+    <!-- Crown Apex -->
+    <path d="M-25,-85 L0,-125 L25,-85 L12,-70 L0,-80 L-12,-70 Z" fill="url(#goldGrad)" />
+    <circle cx="0" cy="-135" r="4" fill="#F59E0B" />
+    <circle cx="-28" cy="-90" r="3" fill="#F97316" />
+    <circle cx="28" cy="-90" r="3" fill="#F97316" />
+
+    <!-- Left Outer Structural Beam -->
+    <polygon points="-80,80 -55,80 0,-50 -25,-50" fill="url(#goldGrad)" />
+    
+    <!-- Right Outer Structural Beam -->
+    <polygon points="80,80 55,80 0,-50 25,-50" fill="url(#goldGrad)" />
+
+    <!-- Structural Truss Inner Beams (Architectural Details) -->
+    <polygon points="-38,20 -15,20 -30,-15" fill="#F97316" opacity="0.8" />
+    <polygon points="38,20 15,20 30,-15" fill="#F59E0B" opacity="0.8" />
+
+    <!-- Foundation / Crossbar Beam -->
+    <polygon points="-65,45 65,45 50,30 -50,30" fill="url(#goldGrad)" />
+
+    <!-- Base Blueprint / Horizon Line -->
+    <rect x="-90" y="85" width="180" height="4" rx="2" fill="url(#goldGrad)" />
+  </g>
+
+  <!-- TYPOGRAPHY / WORDMARK -->
+  <!-- Primary Brand Name -->
+  <text x="400" y="380" 
+        text-anchor="middle" 
+        fill="#FFFFFF" 
+        font-family="'Cormorant Garamond', 'Cinzel', 'Playfair Display', 'Georgia', serif" 
+        font-size="34" 
+        font-weight="700" 
+        letter-spacing="0.28em">
+    LE PRINCE EGYPTIEN
+  </text>
+
+  <!-- Secondary Industry Descriptor -->
+  <text x="400" y="415" 
+        text-anchor="middle" 
+        fill="#94A3B8" 
+        font-family="'Outfit', 'Inter', 'Helvetica Neue', sans-serif" 
+        font-size="12" 
+        font-weight="500" 
+        letter-spacing="0.45em">
+    CONSTRUCTION &amp; INGENIERIE
+  </text>
+
+  <!-- Divider Line -->
+  <line x1="360" y1="440" x2="440" y2="440" stroke="url(#goldGrad)" stroke-width="2" stroke-linecap="round" />
+
+  <!-- Tagline -->
+  <text x="400" y="470" 
+        text-anchor="middle" 
+        fill="#F59E0B" 
+        font-family="'Outfit', 'Inter', 'Helvetica Neue', sans-serif" 
+        font-size="11" 
+        font-weight="400" 
+        letter-spacing="0.3em">
+    BÂTIR L'EXCELLENCE
+  </text>
+</svg>

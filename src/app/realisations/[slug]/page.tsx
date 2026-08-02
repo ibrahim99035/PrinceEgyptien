@@ -12,6 +12,7 @@ import ProjectMap from '@/components/projects/ProjectMap';
 import RelatedProjectsCarousel from '@/components/projects/RelatedProjectsCarousel';
 import BeforeAfterSlider from '@/components/projects/BeforeAfterSlider';
 import Button from '@/components/ui/Button';
+import BrandMark from '@/components/brand/BrandMark';
 import { getProjectBySlug, getRelatedProjects } from '@/lib/queries/projects';
 import { getStorageUrl, getProjectImageUrl } from '@/lib/storage';
 import { MapPin, Calendar, Share2, ArrowUpRight, ChevronRight } from 'lucide-react';
@@ -323,9 +324,7 @@ export default async function ProjectDetailPage({ params }: { params: Promise<{ 
                   &ldquo;{project.outcome}&rdquo;
                 </blockquote>
                 <div className="flex items-center justify-center gap-4 text-slate-400">
-                  <div className="w-10 h-10 bg-gradient-to-r from-orange-500 to-amber-500 rounded-full flex items-center justify-center font-bold text-white text-sm">
-                    PE
-                  </div>
+                  <BrandMark className="w-10 h-10" />
                   <div className="text-left">
                     <p className="text-white font-bold text-sm">Le Prince Egyptien</p>
                     <p className="text-xs">Direction des Projets</p>

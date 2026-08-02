@@ -3,6 +3,7 @@
 import { useState } from 'react';
 import { useRouter } from 'next/navigation';
 import { createClient } from '@/lib/supabase/client';
+import BrandMark from '@/components/brand/BrandMark';
 import { Loader2, LogIn } from 'lucide-react';
 
 export default function AdminLoginPage() {
@@ -43,8 +44,8 @@ export default function AdminLoginPage() {
     <div className="min-h-screen bg-slate-900 flex items-center justify-center p-6">
       <div className="w-full max-w-md">
         <div className="text-center mb-10">
-          <div className="w-16 h-16 bg-gradient-to-br from-orange-500 to-amber-600 rounded-2xl flex items-center justify-center font-bold text-white text-2xl mx-auto mb-6 shadow-xl">
-            PE
+          <div className="w-16 h-16 mx-auto mb-6 shadow-xl">
+            <BrandMark className="w-16 h-16" />
           </div>
           <h1 className="text-3xl font-heading font-extrabold text-white mb-2">
             Administration

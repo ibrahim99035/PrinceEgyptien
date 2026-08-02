@@ -4,7 +4,7 @@ export default function OrganizationSchema() {
     '@type': ['Organization', 'LocalBusiness'],
     name: 'Le Prince Egyptien',
     url: process.env.NEXT_PUBLIC_SITE_URL || 'https://princeegyptien.ma',
-    logo: `${process.env.NEXT_PUBLIC_SITE_URL || 'https://princeegyptien.ma'}/images/logo.png`,
+    logo: `${process.env.NEXT_PUBLIC_SITE_URL || 'https://princeegyptien.ma'}/images/logo.svg`,
     description: 'Votre partenaire de confiance pour vos projets de construction résidentiels, commerciaux et industriels au Maroc.',
     address: {
       '@type': 'PostalAddress',
@@ -20,8 +20,8 @@ export default function OrganizationSchema() {
       { '@type': 'Country', name: 'France' },
     ],
     sameAs: [
-      'https://www.instagram.com/prince.egyptien',
-      'https://www.facebook.com/princeegyptien',
+      'https://www.instagram.com/elamir4144/',
+      'https://www.facebook.com/share/1D88vXrHi7/',
     ],
     foundingDate: '2005',
     numberOfEmployees: { '@type': 'QuantitativeValue', value: 120 },
